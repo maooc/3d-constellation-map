@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D星座图</title>
+  <link rel="stylesheet" href="/src/main.css">
+</head>
+<body>
+  <div id="info">
+    <h1>3D星座图</h1>
+    <p>星座连线有bug - 某些星座的连线不正确或缺失</p>
+    <div id="constellation-info">
+      <p>选择一个星座查看详情</p>
+    </div>
+    <div id="constellations">
+      <button class="const-btn" data-name="orion">猎户座</button>
+      <button class="const-btn" data-name="ursa">大熊座</button>
+      <button class="const-btn" data-name="cassiop">仙后座</button>
+      <button class="const-btn" data-name="leo">狮子座</button>
+    </div>
+  </div>
+  <div id="container"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
