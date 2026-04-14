@@ -21,7 +21,7 @@ const CONSTELLATION_DATA = {
       { name: '参宿五', position: [6, 2, -2], size: 0.8 },
       { name: '参宿六', position: [-5, -5, -3], size: 0.7 }
     ],
-    lines: [[0, 1], [2, 3], [3, 4], [0, 5], [0, 6], [5, 4], [6, 2]],
+    lines: [[0, 5], [0, 2], [2, 3], [3, 4], [2, 6], [4, 1], [6, 1], [5, 4]],
     highlightedIndices: [0, 1, 2, 3, 4, 5, 6]
   },
   ursa: {
